@@ -22,8 +22,8 @@ streamlit run app.py
 | Metric | Score |
 |--------|-------|
 | Accuracy | ~97% |
-| Precision (spam) | ~XX% |
-| Recall (spam) | ~XX% |
+| Precision (spam) | ~99 % |
+| Recall (spam) | ~90% |
 
 ## What I learned
 TF-IDF converts text into numerical vectors by scoring how important a word is 
